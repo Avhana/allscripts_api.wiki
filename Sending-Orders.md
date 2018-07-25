@@ -1,7 +1,7 @@
 To send orders to patients in allscripts first you have to build the xml using 
 ***
 
-xml = AllscriptsApi::Orders::Order.build_xml(site_id, user_id, order_date, encounter_id
+xml = AllscriptsApi::Orders::Order.build_xml(site_id, user_id, order_date, encounter_id)
 
 ***
 
